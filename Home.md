@@ -4,7 +4,7 @@ Welcome to the FocusNest wiki!
 | Name            | Github       | Email                  |
 |-----------------|--------------|------------------------|
 | Azim Mukith     | azimukith    | imukith@ualberta.ca    |
-| Mihaly LastName | mehi-works   | flandorf@ualberta.ca.  |
+| Mihaly LastName | mehi-works   | flandorf@ualberta.ca   |
 | Ivan LastName   | username     | Ivan.mikr.RL@gmail.com |
 | Sarah Gerima    | Sarahbyte    | sarahgerima@outlook.com|
 | Prateek Annam   | username     | annam@ualberta.ca      |
